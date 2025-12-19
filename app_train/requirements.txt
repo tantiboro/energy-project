@@ -1,0 +1,8 @@
+functions-framework==3.*
+pandas
+google-cloud-bigquery
+google-cloud-storage
+scikit-learn
+numpy
+pyarrow
+db-dtypes   
